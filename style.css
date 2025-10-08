@@ -1,0 +1,21 @@
+/* Style for all <h1> elements */
+h1 {
+    color: #2c3e50; /* A dark blue-gray for the main heading */
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+/* Style for all <h2> elements */
+h2 {
+    color: #34495e; /* A slightly different dark gray for subheadings */
+    font-family: "Helvetica Neue", sans-serif;
+    border-bottom: 2px solid #ecf0f1; /* A light gray bottom border */
+}
+
+/* Style for all <p> elements */
+p {
+    font-family: "Segoe UI", sans-serif;
+    color: #7f8c8d; /* A subtle, readable gray */
+    line-height: 1.6; /* Increases space between lines for readability */
+    margin-bottom: 20px; /* Adds space after each paragraph */
+}
